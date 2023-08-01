@@ -4,6 +4,8 @@
 --- 
 
 ## Design
++ [MIRO]()
++ [FIGMA]()
 
 ---
 
