@@ -1,5 +1,5 @@
 ## FLOW
-TEMPLATE(https://github.com/SleepIsDead/GNT_FrontEnd/wiki/%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%AA%A8%EC%9D%8C)
+[TEMPLATE](https://github.com/SleepIsDead/GNT_FrontEnd/wiki/%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%AA%A8%EC%9D%8C)
 
 --- 
 
