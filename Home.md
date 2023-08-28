@@ -22,4 +22,5 @@
 + [Github+Discord](https://jjong2.tistory.com/65)
 + [API](https://jogeum.net/16)
 + [CI/CD](https://ji5485.github.io/post/2021-06-06/build-ci-cd-pipeline-using-github-actions/)
++ [JWT](https://ailiartsua.tistory.com/25)
 ---
